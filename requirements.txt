@@ -1,0 +1,5 @@
+crewai
+langchain
+langchain-community
+gradio
+langchain-google-genai
